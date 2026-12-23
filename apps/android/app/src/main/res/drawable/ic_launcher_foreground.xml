@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The white CudBox cloud stays inside the 66dp adaptive safe zone on every launcher mask. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="58dp" android:height="40dp" android:gravity="center">
+        <bitmap
+            android:src="@drawable/brand_mark_white"
+            android:gravity="fill"
+            android:filter="true" />
+    </item>
+</layer-list>

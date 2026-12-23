@@ -1,0 +1,12 @@
+MiSans Regular and Medium
+
+Source: apps/dashboard/src/fonts/MiSans-Regular.woff2 and MiSans-Medium.woff2
+in the CudBox repository. Converted to TTF without changing glyph outlines.
+
+Embedded font notice:
+Copyright © 2020-2025 Beijing Xiaomi Mobile Software Co.,Ltd. All Rights Reserved.
+Manufacturer: Hanyi Fonts
+Designer: Beijing Xiaomi Mobile Software Co.,Ltd & Hanyi Fonts
+
+Official font information and terms: https://hyperos.mi.com/font/
+This notice records provenance; it does not replace the upstream font terms.
